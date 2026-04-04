@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Redirecting...</title>
+  </head>
+  <body>
+    <script>
+      const host = window.location.hostname;
+      if (host === "venue.crossings.church") {
+        window.location.href =
+          "https://resources.crossings.church/events/venue-worship-service";
+      } else {
+        window.location.href =
+          "https://resources.crossings.church/events/sanctuary-worship-service";
+      }
+    </script>
+    <noscript>
+      <p>
+        Redirecting... If you are not redirected,
+        <a
+          href="https://resources.crossings.church/events/sanctuary-worship-service"
+          >click here</a
+        >.
+      </p>
+    </noscript>
+  </body>
+</html>
