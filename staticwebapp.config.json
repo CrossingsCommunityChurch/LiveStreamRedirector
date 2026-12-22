@@ -2,8 +2,11 @@
   "routes": [
     {
       "route": "/*",
-      "serve": "/index.html",
-      "statusCode": 200
+      "redirect": "https://sanct.crossings.church",
+      "statusCode": 302,
+      "headers": {
+        "Cache-Control": "no-store"
+      }
     }
   ]
 }
