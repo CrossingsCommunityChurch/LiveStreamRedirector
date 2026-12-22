@@ -2,27 +2,17 @@
 <html>
   <head>
     <title>Redirecting...</title>
+    <!-- Fallback only: staticwebapp.config.json normally answers every request
+         with a 302 before this page is served. -->
+    <meta http-equiv="refresh" content="0; url=https://sanct.crossings.church" />
   </head>
   <body>
     <script>
-      const host = window.location.hostname;
-      if (host === 'venue.crossings.church' || host === "venuetest.crossings.church") {
-        console.log(host)
-        window.location.href =
-          "https://resources.crossings.church/events/venue-worship-service";
-      } else {
-        window.location.href =
-          "https://resources.crossings.church/events/sanctuary-worship-service";
-      }
+      window.location.replace("https://sanct.crossings.church");
     </script>
-    <noscript>
-      <p>
-        Redirecting... If you are not redirected,
-        <a
-          href="https://resources.crossings.church/events/sanctuary-worship-service"
-          >click here</a
-        >.
-      </p>
-    </noscript>
+    <p>
+      Redirecting... If you are not redirected,
+      <a href="https://sanct.crossings.church">click here</a>.
+    </p>
   </body>
 </html>
